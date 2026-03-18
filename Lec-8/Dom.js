@@ -38,23 +38,37 @@
 //       console.log(allLiElement[2].innerHTML);
 
 
-let inputElementPassword = document.querySelector("#password")
-let inputElementbtn = document.querySelector("#btn")
+// let inputElementPassword = document.querySelector("#password")
+// let inputElementbtn = document.querySelector("#btn")
 
-function showHidePassword(){
+// function showHidePassword(){
 
-    if(inputElementbtn.innerHTML == "show"){
-        inputElementPassword.type = "text"
-        inputElementbtn.innerHTML = "hide"
-    }
-    else{
-        inputElementPassword.type = "password"
-        inputElementbtn.innerHTML = "show"
-    }
+//     if(inputElementbtn.innerHTML == "show"){
+//         inputElementPassword.type = "text"
+//         inputElementbtn.innerHTML = "hide"
+//     }
+//     else{
+//         inputElementPassword.type = "password"
+//         inputElementbtn.innerHTML = "show"
+//     }
 
-}
+// }
 
-let inputstylebtn = document.querySelector("#stylecss")
-inputstylebtn.addEventListener("click",()=>{
-    alert("style missing")
+// let inputstylebtn = document.querySelector("#stylecss")
+// inputstylebtn.addEventListener("click",()=>{
+//     alert("style missing")
+// })
+
+//DARK LIGHT MODE
+let darkbtn = document.querySelector("#dark");
+let lightbtn = document.querySelector("#light");
+
+darkbtn.addEventListener("click",()=>{
+    document.body.style.background="black"
+    document.body.style.color="white"
+})
+
+lightbtn.addEventListener("click",()=>{
+    document.body.style.background="white"
+    document.body.style.color="black"
 })
